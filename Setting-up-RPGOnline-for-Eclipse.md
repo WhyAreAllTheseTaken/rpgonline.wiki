@@ -22,3 +22,19 @@ This is a tutorial on how to install RPGOnline for the Eclipse IDE. This tutoria
 [[https://github.com/Tomaso2468/rpgonline/blob/master/wiki/install_eclipse/Screenshot%20(178).png]]
 5. Navigate to the folder you extracted the library into.
 [[https://github.com/Tomaso2468/rpgonline/blob/master/wiki/install_eclipse/Screenshot%20(180).png]]
+6. Select all jar files in this folder and add them to the library (Press CTRL+A to make this easier).
+[[https://github.com/Tomaso2468/rpgonline/blob/master/wiki/install_eclipse/Screenshot%20(181).png]]
+7. Navigate to the lwjgl.jar file and expand it if it is not expanded.
+[[https://github.com/Tomaso2468/rpgonline/blob/master/wiki/install_eclipse/Screenshot%20(182).png]]
+8. Select Native Library Location and then press "Edit".
+[[https://github.com/Tomaso2468/rpgonline/blob/master/wiki/install_eclipse/Screenshot%20(184).png]]
+9. Select "External Folder"
+[[https://github.com/Tomaso2468/rpgonline/blob/master/wiki/install_eclipse/Screenshot%20(185).png]]
+10. Navigate and select the extracted rpgonline folder.
+[[https://github.com/Tomaso2468/rpgonline/blob/master/wiki/install_eclipse/Screenshot%20(186).png]]
+11. Press "OK"
+[[https://github.com/Tomaso2468/rpgonline/blob/master/wiki/install_eclipse/Screenshot%20(187).png]]
+12. Press "Apply and Close"
+[[https://github.com/Tomaso2468/rpgonline/blob/master/wiki/install_eclipse/Screenshot%20(188).png]]
+
+That is all that is needed. To add RPGOnline to your project simply add it the same way as any other library in eclipse.
