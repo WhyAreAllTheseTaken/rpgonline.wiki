@@ -1,4 +1,3 @@
-# Version
 RPGOnline comes with a version API that allows version numbers to be compared.
 
 This was originally based on [Semantic Versioning](https://semver.org) but that lacked the ability to compare snapshots and did not standardise development builds.
