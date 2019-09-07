@@ -1,0 +1,1 @@
+This is a tutorial on how to install RPGOnline for the Eclipse IDE. This tutorial assumes you already have "Eclipse IDE for Java Developers" installed.
