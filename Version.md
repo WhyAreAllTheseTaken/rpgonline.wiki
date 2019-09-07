@@ -21,7 +21,7 @@ The fix number can have several prefixes.
 - The `d` prefix indicates an incomplete development build. These are considered to be equal to a snapshot of the same number. The version number here is shared between the snapshot version.
 
 ## Example
-A simplified example of a series of versions would look like this:
+A example of a series of versions (excluding dates) would look like this:
 1. 0.0.0-d0
 2. 0.0.0-s1
 3. 0.0.0-d2
